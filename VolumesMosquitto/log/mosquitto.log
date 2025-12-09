@@ -1,0 +1,34 @@
+1765269472: mosquitto version 2.0.22 starting
+1765269472: Config loaded from /mosquitto/config/mosquitto.conf.
+1765269472: Opening ipv4 listen socket on port 1883.
+1765269472: Opening ipv6 listen socket on port 1883.
+1765269472: mosquitto version 2.0.22 running
+1765269592: New connection from 172.20.0.1:48640 on port 1883.
+1765269592: New client connected from 172.20.0.1:48640 as postman-mqtt-client-1765269591156 (p5, c0, k60).
+1765269592: No will message specified.
+1765269592: Sending CONNACK to postman-mqtt-client-1765269591156 (0, 0)
+1765269592: Received SUBSCRIBE from postman-mqtt-client-1765269591156
+1765269592: 	TopicCondrole (QoS 0)
+1765269592: postman-mqtt-client-1765269591156 0 TopicCondrole
+1765269592: Sending SUBACK to postman-mqtt-client-1765269591156
+1765269592: Received PUBLISH from postman-mqtt-client-1765269591156 (d0, q0, r0, m0, 'TopicCondrole', ... (19 bytes))
+1765269592: Sending PUBLISH to postman-mqtt-client-1765269591156 (d0, q0, r0, m0, 'TopicCondrole', ... (19 bytes))
+1765269652: Received PINGREQ from postman-mqtt-client-1765269591156
+1765269652: Sending PINGRESP to postman-mqtt-client-1765269591156
+1765269712: Received PINGREQ from postman-mqtt-client-1765269591156
+1765269712: Sending PINGRESP to postman-mqtt-client-1765269591156
+1765269765: Received UNSUBSCRIBE from postman-mqtt-client-1765269591156
+1765269765: 	TopicCondrole
+1765269765: postman-mqtt-client-1765269591156 TopicCondrole
+1765269765: Sending UNSUBACK to postman-mqtt-client-1765269591156
+1765269766: Received SUBSCRIBE from postman-mqtt-client-1765269591156
+1765269766: 	TopicControle (QoS 0)
+1765269766: postman-mqtt-client-1765269591156 0 TopicControle
+1765269766: Sending SUBACK to postman-mqtt-client-1765269591156
+1765269790: Client postman-mqtt-client-1765269591156 closed its connection.
+1765270093: mosquitto version 2.0.22 terminating
+1765270422: mosquitto version 2.0.22 starting
+1765270422: Config loaded from /mosquitto/config/mosquitto.conf.
+1765270422: Opening ipv4 listen socket on port 1883.
+1765270422: Opening ipv6 listen socket on port 1883.
+1765270422: mosquitto version 2.0.22 running
