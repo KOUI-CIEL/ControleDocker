@@ -298,3 +298,182 @@
 1765276571: 	BTS (QoS 0)
 1765276571: mqttx_9ef17d46 0 BTS
 1765276571: Sending SUBACK to mqttx_9ef17d46
+1765276631: Received PINGREQ from mqttx_9ef17d46
+1765276631: Sending PINGRESP to mqttx_9ef17d46
+1765276691: Received PINGREQ from mqttx_9ef17d46
+1765276691: Sending PINGRESP to mqttx_9ef17d46
+1765276719: mosquitto version 2.0.22 terminating
+1765276719: Client mqttx_9ef17d46 closed its connection.
+1765276725: mosquitto version 2.0.22 starting
+1765276725: Config loaded from /mosquitto/config/mosquitto.conf.
+1765276725: Opening ipv4 listen socket on port 1883.
+1765276725: Opening ipv6 listen socket on port 1883.
+1765276725: Opening websockets listen socket on port 9005.
+1765276725: mosquitto version 2.0.22 running
+1765276725: New client connected from ::ffff:172.20.0.1:50230 as mqttx_9ef17d46 (p5, c1, k60).
+1765276725: No will message specified.
+1765276725: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765276725: Received SUBSCRIBE from mqttx_9ef17d46
+1765276725: 	BTS (QoS 0)
+1765276725: mqttx_9ef17d46 0 BTS
+1765276725: Sending SUBACK to mqttx_9ef17d46
+1765276768: Client <unknown> closed its connection.
+1765276782: Client <unknown> closed its connection.
+1765276786: Received PINGREQ from mqttx_9ef17d46
+1765276786: Sending PINGRESP to mqttx_9ef17d46
+1765276796: Client <unknown> closed its connection.
+1765276810: Client <unknown> closed its connection.
+1765276824: Client <unknown> closed its connection.
+1765276838: Client <unknown> closed its connection.
+1765276847: Received PINGREQ from mqttx_9ef17d46
+1765276847: Sending PINGRESP to mqttx_9ef17d46
+1765276852: Client <unknown> closed its connection.
+1765276866: Client <unknown> closed its connection.
+1765276880: Client <unknown> closed its connection.
+1765276894: Client <unknown> closed its connection.
+1765276908: Received PINGREQ from mqttx_9ef17d46
+1765276908: Sending PINGRESP to mqttx_9ef17d46
+1765276908: Client <unknown> closed its connection.
+1765276922: Client <unknown> closed its connection.
+1765276936: Client <unknown> closed its connection.
+1765276968: Received PINGREQ from mqttx_9ef17d46
+1765276968: Sending PINGRESP to mqttx_9ef17d46
+1765277003: Client <unknown> closed its connection.
+1765277017: Client <unknown> closed its connection.
+1765277031: Client <unknown> closed its connection.
+1765277045: Client <unknown> closed its connection.
+1765277054: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277054: New client connected from ::ffff:172.20.0.1:54422 as mqttx_9ef17d46 (p5, c1, k60).
+1765277054: No will message specified.
+1765277054: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277054: Client mqttx_9ef17d46 closed its connection.
+1765277054: Received SUBSCRIBE from mqttx_9ef17d46
+1765277054: 	BTS (QoS 0)
+1765277054: mqttx_9ef17d46 0 BTS
+1765277054: Sending SUBACK to mqttx_9ef17d46
+1765277059: Client <unknown> closed its connection.
+1765277073: Client <unknown> closed its connection.
+1765277087: Client <unknown> closed its connection.
+1765277101: Client <unknown> closed its connection.
+1765277114: Received PINGREQ from mqttx_9ef17d46
+1765277114: Sending PINGRESP to mqttx_9ef17d46
+1765277115: Client <unknown> closed its connection.
+1765277129: Client <unknown> closed its connection.
+1765277143: Client <unknown> closed its connection.
+1765277157: Client <unknown> closed its connection.
+1765277171: Client <unknown> closed its connection.
+1765277174: Received PINGREQ from mqttx_9ef17d46
+1765277174: Sending PINGRESP to mqttx_9ef17d46
+1765277181: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277181: New client connected from ::ffff:172.20.0.1:48256 as mqttx_9ef17d46 (p5, c1, k60).
+1765277181: No will message specified.
+1765277181: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277181: Client mqttx_9ef17d46 closed its connection.
+1765277185: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277185: New client connected from ::ffff:172.20.0.1:56388 as mqttx_9ef17d46 (p5, c1, k60).
+1765277185: No will message specified.
+1765277185: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277185: Client mqttx_9ef17d46 closed its connection.
+1765277185: Received SUBSCRIBE from mqttx_9ef17d46
+1765277185: 	BTS (QoS 0)
+1765277185: mqttx_9ef17d46 0 BTS
+1765277185: Sending SUBACK to mqttx_9ef17d46
+1765277185: Client <unknown> closed its connection.
+1765277199: Client <unknown> closed its connection.
+1765277213: Client <unknown> closed its connection.
+1765277227: Client <unknown> closed its connection.
+1765277241: Client <unknown> closed its connection.
+1765277245: Received PINGREQ from mqttx_9ef17d46
+1765277245: Sending PINGRESP to mqttx_9ef17d46
+1765277255: Client <unknown> closed its connection.
+1765277269: Client <unknown> closed its connection.
+1765277283: Client <unknown> closed its connection.
+1765277297: Client <unknown> closed its connection.
+1765277301: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277301: New client connected from ::ffff:172.20.0.1:55742 as mqttx_9ef17d46 (p5, c1, k60).
+1765277301: No will message specified.
+1765277301: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277301: Client mqttx_9ef17d46 closed its connection.
+1765277305: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277305: New client connected from ::ffff:172.20.0.1:60868 as mqttx_9ef17d46 (p5, c1, k60).
+1765277305: No will message specified.
+1765277305: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277305: Client mqttx_9ef17d46 closed its connection.
+1765277305: Received SUBSCRIBE from mqttx_9ef17d46
+1765277305: 	BTS (QoS 0)
+1765277305: mqttx_9ef17d46 0 BTS
+1765277305: Sending SUBACK to mqttx_9ef17d46
+1765277311: Client <unknown> closed its connection.
+1765277325: Client <unknown> closed its connection.
+1765277339: Client <unknown> closed its connection.
+1765277353: Client <unknown> closed its connection.
+1765277365: Received PINGREQ from mqttx_9ef17d46
+1765277365: Sending PINGRESP to mqttx_9ef17d46
+1765277367: Client <unknown> closed its connection.
+1765277381: Client <unknown> closed its connection.
+1765277395: Client <unknown> closed its connection.
+1765277409: Client <unknown> closed its connection.
+1765277421: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277421: New client connected from ::ffff:172.20.0.1:47180 as mqttx_9ef17d46 (p5, c1, k60).
+1765277421: No will message specified.
+1765277421: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277421: Client mqttx_9ef17d46 closed its connection.
+1765277423: Client <unknown> closed its connection.
+1765277425: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277425: New client connected from ::ffff:172.20.0.1:46290 as mqttx_9ef17d46 (p5, c1, k60).
+1765277425: No will message specified.
+1765277425: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277425: Client mqttx_9ef17d46 closed its connection.
+1765277425: Received SUBSCRIBE from mqttx_9ef17d46
+1765277425: 	BTS (QoS 0)
+1765277425: mqttx_9ef17d46 0 BTS
+1765277425: Sending SUBACK to mqttx_9ef17d46
+1765277437: Client <unknown> closed its connection.
+1765277451: Client <unknown> closed its connection.
+1765277465: Client <unknown> closed its connection.
+1765277480: Client <unknown> closed its connection.
+1765277485: Received PINGREQ from mqttx_9ef17d46
+1765277485: Sending PINGRESP to mqttx_9ef17d46
+1765277494: Client <unknown> closed its connection.
+1765277508: Client <unknown> closed its connection.
+1765277522: Client <unknown> closed its connection.
+1765277536: Client <unknown> closed its connection.
+1765277541: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277541: New client connected from ::ffff:172.20.0.1:45612 as mqttx_9ef17d46 (p5, c1, k60).
+1765277541: No will message specified.
+1765277541: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277541: Client mqttx_9ef17d46 closed its connection.
+1765277545: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277545: New client connected from ::ffff:172.20.0.1:34578 as mqttx_9ef17d46 (p5, c1, k60).
+1765277545: No will message specified.
+1765277545: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277545: Client mqttx_9ef17d46 closed its connection.
+1765277545: Received SUBSCRIBE from mqttx_9ef17d46
+1765277545: 	BTS (QoS 0)
+1765277545: mqttx_9ef17d46 0 BTS
+1765277545: Sending SUBACK to mqttx_9ef17d46
+1765277550: Client <unknown> closed its connection.
+1765277564: Client <unknown> closed its connection.
+1765277578: Client <unknown> closed its connection.
+1765277592: Client <unknown> closed its connection.
+1765277605: Received PINGREQ from mqttx_9ef17d46
+1765277605: Sending PINGRESP to mqttx_9ef17d46
+1765277606: Client <unknown> closed its connection.
+1765277620: Client <unknown> closed its connection.
+1765277634: Client <unknown> closed its connection.
+1765277648: Client <unknown> closed its connection.
+1765277661: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277661: New client connected from ::ffff:172.20.0.1:39980 as mqttx_9ef17d46 (p5, c1, k60).
+1765277661: No will message specified.
+1765277661: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277661: Client mqttx_9ef17d46 closed its connection.
+1765277662: Client <unknown> closed its connection.
+1765277665: Client mqttx_9ef17d46 already connected, closing old connection.
+1765277665: New client connected from ::ffff:172.20.0.1:34038 as mqttx_9ef17d46 (p5, c1, k60).
+1765277665: No will message specified.
+1765277665: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765277665: Client mqttx_9ef17d46 closed its connection.
+1765277665: Received SUBSCRIBE from mqttx_9ef17d46
+1765277665: 	BTS (QoS 0)
+1765277665: mqttx_9ef17d46 0 BTS
+1765277665: Sending SUBACK to mqttx_9ef17d46
