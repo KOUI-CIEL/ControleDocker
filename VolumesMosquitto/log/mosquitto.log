@@ -32,3 +32,269 @@
 1765270422: Opening ipv4 listen socket on port 1883.
 1765270422: Opening ipv6 listen socket on port 1883.
 1765270422: mosquitto version 2.0.22 running
+1765271690: mosquitto version 2.0.22 terminating
+1765271699: mosquitto version 2.0.22 starting
+1765271699: Config loaded from /mosquitto/config/mosquitto.conf.
+1765271699: Opening ipv4 listen socket on port 1883.
+1765271699: Opening ipv6 listen socket on port 1883.
+1765271699: Opening websockets listen socket on port 9005.
+1765271699: mosquitto version 2.0.22 running
+1765271929: mosquitto version 2.0.22 terminating
+1765271935: mosquitto version 2.0.22 starting
+1765271935: Config loaded from /mosquitto/config/mosquitto.conf.
+1765271935: Opening ipv4 listen socket on port 1883.
+1765271935: Opening ipv6 listen socket on port 1883.
+1765271935: Opening websockets listen socket on port 9005.
+1765271935: mosquitto version 2.0.22 running
+1765272157: mosquitto version 2.0.22 terminating
+1765272161: mosquitto version 2.0.22 starting
+1765272161: Config loaded from /mosquitto/config/mosquitto.conf.
+1765272161: Opening ipv4 listen socket on port 1883.
+1765272161: Opening ipv6 listen socket on port 1883.
+1765272161: Opening websockets listen socket on port 9005.
+1765272161: mosquitto version 2.0.22 running
+1765272171: mosquitto version 2.0.22 terminating
+1765272177: mosquitto version 2.0.22 starting
+1765272177: Config loaded from /mosquitto/config/mosquitto.conf.
+1765272177: Opening ipv4 listen socket on port 1883.
+1765272177: Opening ipv6 listen socket on port 1883.
+1765272177: Opening websockets listen socket on port 9005.
+1765272177: mosquitto version 2.0.22 running
+1765272199: mosquitto version 2.0.22 terminating
+1765272205: mosquitto version 2.0.22 starting
+1765272205: Config loaded from /mosquitto/config/mosquitto.conf.
+1765272205: Opening ipv4 listen socket on port 1883.
+1765272205: Opening ipv6 listen socket on port 1883.
+1765272205: Opening websockets listen socket on port 9005.
+1765272205: mosquitto version 2.0.22 running
+1765272333: mosquitto version 2.0.22 terminating
+1765272337: mosquitto version 2.0.22 starting
+1765272337: Config loaded from /mosquitto/config/mosquitto.conf.
+1765272337: Opening ipv4 listen socket on port 1883.
+1765272337: Opening ipv6 listen socket on port 1883.
+1765272337: Opening websockets listen socket on port 9005.
+1765272337: mosquitto version 2.0.22 running
+1765273396: mosquitto version 2.0.22 terminating
+1765273402: mosquitto version 2.0.22 starting
+1765273402: Config loaded from /mosquitto/config/mosquitto.conf.
+1765273402: Opening ipv4 listen socket on port 1883.
+1765273402: Opening ipv6 listen socket on port 1883.
+1765273402: Opening websockets listen socket on port 9005.
+1765273402: mosquitto version 2.0.22 running
+1765274058: New client connected from ::ffff:172.20.0.1:34810 as mqttx_a422e24d (p5, c1, k60).
+1765274058: No will message specified.
+1765274058: Sending CONNACK to mqttx_a422e24d (0, 0)
+1765274092: Received SUBSCRIBE from mqttx_a422e24d
+1765274092: 	BTS (QoS 0)
+1765274092: mqttx_a422e24d 0 BTS
+1765274092: Sending SUBACK to mqttx_a422e24d
+1765274142: New client connected from ::ffff:172.20.0.1:47100 as mqttx_6bd94b65 (p5, c1, k60).
+1765274142: No will message specified.
+1765274142: Sending CONNACK to mqttx_6bd94b65 (0, 0)
+1765274152: Received PINGREQ from mqttx_a422e24d
+1765274152: Sending PINGRESP to mqttx_a422e24d
+1765274158: Received SUBSCRIBE from mqttx_6bd94b65
+1765274158: 	BTS (QoS 0)
+1765274158: mqttx_6bd94b65 0 BTS
+1765274158: Sending SUBACK to mqttx_6bd94b65
+1765274166: Client mqttx_6bd94b65 closed its connection.
+1765274166: Client mqttx_a422e24d closed its connection.
+1765274196: New client connected from ::ffff:172.20.0.1:35038 as mqttx_64b0f31f (p5, c1, k60).
+1765274196: No will message specified.
+1765274196: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274208: Received SUBSCRIBE from mqttx_64b0f31f
+1765274208: 	BTS (QoS 0)
+1765274208: mqttx_64b0f31f 0 BTS
+1765274208: Sending SUBACK to mqttx_64b0f31f
+1765274234: Client mqttx_64b0f31f closed its connection.
+1765274236: mosquitto version 2.0.22 terminating
+1765274241: mosquitto version 2.0.22 starting
+1765274241: Config loaded from /mosquitto/config/mosquitto.conf.
+1765274241: Opening ipv4 listen socket on port 1883.
+1765274241: Opening ipv6 listen socket on port 1883.
+1765274241: Opening websockets listen socket on port 9005.
+1765274241: mosquitto version 2.0.22 running
+1765274261: New client connected from ::ffff:172.20.0.1:45600 as mqttx_64b0f31f (p5, c1, k60).
+1765274261: No will message specified.
+1765274261: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274261: Received SUBSCRIBE from mqttx_64b0f31f
+1765274261: 	BTS (QoS 0)
+1765274261: mqttx_64b0f31f 0 BTS
+1765274261: Sending SUBACK to mqttx_64b0f31f
+1765274302: Received SUBSCRIBE from mqttx_64b0f31f
+1765274302: 	testtopic/# (QoS 0)
+1765274302: mqttx_64b0f31f 0 testtopic/#
+1765274302: Sending SUBACK to mqttx_64b0f31f
+1765274362: Received PINGREQ from mqttx_64b0f31f
+1765274362: Sending PINGRESP to mqttx_64b0f31f
+1765274422: Received PINGREQ from mqttx_64b0f31f
+1765274422: Sending PINGRESP to mqttx_64b0f31f
+1765274429: Received DISCONNECT from mqttx_64b0f31f
+1765274429: Client mqttx_64b0f31f disconnected.
+1765274450: New client connected from ::ffff:172.20.0.1:38854 as mqttx_64b0f31f (p5, c1, k60).
+1765274450: No will message specified.
+1765274450: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274450: Received SUBSCRIBE from mqttx_64b0f31f
+1765274450: 	BTS (QoS 0)
+1765274450: mqttx_64b0f31f 0 BTS
+1765274450: Sending SUBACK to mqttx_64b0f31f
+1765274450: Received SUBSCRIBE from mqttx_64b0f31f
+1765274450: 	testtopic/# (QoS 0)
+1765274450: mqttx_64b0f31f 0 testtopic/#
+1765274450: Sending SUBACK to mqttx_64b0f31f
+1765274474: Received DISCONNECT from mqttx_64b0f31f
+1765274474: Client mqttx_64b0f31f disconnected.
+1765274478: New client connected from ::ffff:172.20.0.1:56276 as mqttx_64b0f31f (p5, c1, k60).
+1765274478: No will message specified.
+1765274478: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274478: Received SUBSCRIBE from mqttx_64b0f31f
+1765274478: 	BTS (QoS 0)
+1765274478: mqttx_64b0f31f 0 BTS
+1765274478: Sending SUBACK to mqttx_64b0f31f
+1765274478: Received SUBSCRIBE from mqttx_64b0f31f
+1765274478: 	testtopic/# (QoS 0)
+1765274478: mqttx_64b0f31f 0 testtopic/#
+1765274478: Sending SUBACK to mqttx_64b0f31f
+1765274538: Received PINGREQ from mqttx_64b0f31f
+1765274538: Sending PINGRESP to mqttx_64b0f31f
+1765274544: Client mqttx_64b0f31f closed its connection.
+1765274851: New client connected from ::ffff:172.20.0.1:52026 as mqttx_64b0f31f (p5, c1, k60).
+1765274851: No will message specified.
+1765274851: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274851: Received SUBSCRIBE from mqttx_64b0f31f
+1765274851: 	BTS (QoS 0)
+1765274851: mqttx_64b0f31f 0 BTS
+1765274851: Sending SUBACK to mqttx_64b0f31f
+1765274851: Received SUBSCRIBE from mqttx_64b0f31f
+1765274851: 	testtopic/# (QoS 0)
+1765274851: mqttx_64b0f31f 0 testtopic/#
+1765274851: Sending SUBACK to mqttx_64b0f31f
+1765274899: Client mqttx_64b0f31f closed its connection.
+1765274916: New connection from 172.20.0.1:59050 on port 1883.
+1765274916: New client connected from 172.20.0.1:59050 as postman-mqtt-client-1765274916043 (p5, c0, k60).
+1765274916: No will message specified.
+1765274916: Sending CONNACK to postman-mqtt-client-1765274916043 (0, 0)
+1765274916: Received SUBSCRIBE from postman-mqtt-client-1765274916043
+1765274916: 	TopicControle (QoS 0)
+1765274916: postman-mqtt-client-1765274916043 0 TopicControle
+1765274916: Sending SUBACK to postman-mqtt-client-1765274916043
+1765274932: Received SUBSCRIBE from postman-mqtt-client-1765274916043
+1765274932: 	BTS (QoS 0)
+1765274932: postman-mqtt-client-1765274916043 0 BTS
+1765274932: Sending SUBACK to postman-mqtt-client-1765274916043
+1765274940: Client postman-mqtt-client-1765274916043 closed its connection.
+1765274965: New client connected from ::ffff:172.20.0.1:46466 as mqttx_64b0f31f (p5, c1, k60).
+1765274965: No will message specified.
+1765274965: Sending CONNACK to mqttx_64b0f31f (0, 0)
+1765274965: Received SUBSCRIBE from mqttx_64b0f31f
+1765274965: 	BTS (QoS 0)
+1765274965: mqttx_64b0f31f 0 BTS
+1765274965: Sending SUBACK to mqttx_64b0f31f
+1765274965: Received SUBSCRIBE from mqttx_64b0f31f
+1765274965: 	testtopic/# (QoS 0)
+1765274965: mqttx_64b0f31f 0 testtopic/#
+1765274965: Sending SUBACK to mqttx_64b0f31f
+1765274967: Received UNSUBSCRIBE from mqttx_64b0f31f
+1765274967: 	BTS
+1765274967: mqttx_64b0f31f BTS
+1765274967: Sending UNSUBACK to mqttx_64b0f31f
+1765274969: Received UNSUBSCRIBE from mqttx_64b0f31f
+1765274969: 	testtopic/#
+1765274969: mqttx_64b0f31f testtopic/#
+1765274969: Sending UNSUBACK to mqttx_64b0f31f
+1765274971: Received DISCONNECT from mqttx_64b0f31f
+1765274971: Client mqttx_64b0f31f disconnected.
+1765275028: New client connected from ::ffff:172.20.0.1:43238 as mqttx_9ef17d46 (p5, c1, k60).
+1765275028: No will message specified.
+1765275028: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765275038: Received SUBSCRIBE from mqttx_9ef17d46
+1765275038: 	BTS (QoS 0)
+1765275038: mqttx_9ef17d46 0 BTS
+1765275038: Sending SUBACK to mqttx_9ef17d46
+1765275098: Received PINGREQ from mqttx_9ef17d46
+1765275098: Sending PINGRESP to mqttx_9ef17d46
+1765275158: Received PINGREQ from mqttx_9ef17d46
+1765275158: Sending PINGRESP to mqttx_9ef17d46
+1765275218: Received PINGREQ from mqttx_9ef17d46
+1765275218: Sending PINGRESP to mqttx_9ef17d46
+1765275278: Received PINGREQ from mqttx_9ef17d46
+1765275278: Sending PINGRESP to mqttx_9ef17d46
+1765275338: Received PINGREQ from mqttx_9ef17d46
+1765275338: Sending PINGRESP to mqttx_9ef17d46
+1765275398: Received PINGREQ from mqttx_9ef17d46
+1765275398: Sending PINGRESP to mqttx_9ef17d46
+1765275458: Received PINGREQ from mqttx_9ef17d46
+1765275458: Sending PINGRESP to mqttx_9ef17d46
+1765275518: Received PINGREQ from mqttx_9ef17d46
+1765275518: Sending PINGRESP to mqttx_9ef17d46
+1765275578: Received PINGREQ from mqttx_9ef17d46
+1765275578: Sending PINGRESP to mqttx_9ef17d46
+1765275638: Received PINGREQ from mqttx_9ef17d46
+1765275638: Sending PINGRESP to mqttx_9ef17d46
+1765275698: Received PINGREQ from mqttx_9ef17d46
+1765275698: Sending PINGRESP to mqttx_9ef17d46
+1765275758: Received PINGREQ from mqttx_9ef17d46
+1765275758: Sending PINGRESP to mqttx_9ef17d46
+1765275818: Received PINGREQ from mqttx_9ef17d46
+1765275818: Sending PINGRESP to mqttx_9ef17d46
+1765275878: Received PINGREQ from mqttx_9ef17d46
+1765275878: Sending PINGRESP to mqttx_9ef17d46
+1765275938: Received PINGREQ from mqttx_9ef17d46
+1765275938: Sending PINGRESP to mqttx_9ef17d46
+1765275998: Received PINGREQ from mqttx_9ef17d46
+1765275998: Sending PINGRESP to mqttx_9ef17d46
+1765276058: Received PINGREQ from mqttx_9ef17d46
+1765276058: Sending PINGRESP to mqttx_9ef17d46
+1765276118: Received PINGREQ from mqttx_9ef17d46
+1765276118: Sending PINGRESP to mqttx_9ef17d46
+1765276178: Received PINGREQ from mqttx_9ef17d46
+1765276178: Sending PINGRESP to mqttx_9ef17d46
+1765276238: Received PINGREQ from mqttx_9ef17d46
+1765276238: Sending PINGRESP to mqttx_9ef17d46
+1765276298: Received PINGREQ from mqttx_9ef17d46
+1765276298: Sending PINGRESP to mqttx_9ef17d46
+1765276358: Received PINGREQ from mqttx_9ef17d46
+1765276358: Sending PINGRESP to mqttx_9ef17d46
+1765276416: Received DISCONNECT from mqttx_9ef17d46
+1765276416: Client mqttx_9ef17d46 disconnected.
+1765276437: New client connected from ::ffff:172.20.0.1:56656 as mqttx_9ef17d46 (p5, c1, k60).
+1765276437: No will message specified.
+1765276437: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765276437: Received SUBSCRIBE from mqttx_9ef17d46
+1765276437: 	BTS (QoS 0)
+1765276437: mqttx_9ef17d46 0 BTS
+1765276437: Sending SUBACK to mqttx_9ef17d46
+1765276464: Received PUBLISH from mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (32 bytes))
+1765276464: Sending PUBLISH to mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (32 bytes))
+1765276470: Received PUBLISH from mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (32 bytes))
+1765276470: Sending PUBLISH to mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (32 bytes))
+1765276486: Received PUBLISH from mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (18 bytes))
+1765276486: Sending PUBLISH to mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (18 bytes))
+1765276547: Received PINGREQ from mqttx_9ef17d46
+1765276547: Sending PINGRESP to mqttx_9ef17d46
+1765276547: mosquitto version 2.0.22 terminating
+1765276547: Client mqttx_9ef17d46 closed its connection.
+1765276551: mosquitto version 2.0.22 starting
+1765276551: Config loaded from /mosquitto/config/mosquitto.conf.
+1765276551: Opening ipv4 listen socket on port 1883.
+1765276551: Opening ipv6 listen socket on port 1883.
+1765276551: Opening websockets listen socket on port 9005.
+1765276551: mosquitto version 2.0.22 running
+1765276553: New client connected from ::ffff:172.20.0.1:49026 as mqttx_9ef17d46 (p5, c1, k60).
+1765276553: No will message specified.
+1765276553: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765276553: Received SUBSCRIBE from mqttx_9ef17d46
+1765276553: 	BTS (QoS 0)
+1765276553: mqttx_9ef17d46 0 BTS
+1765276553: Sending SUBACK to mqttx_9ef17d46
+1765276559: Received PUBLISH from mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (18 bytes))
+1765276559: Sending PUBLISH to mqttx_9ef17d46 (d0, q0, r0, m0, 'BTS', ... (18 bytes))
+1765276563: Received DISCONNECT from mqttx_9ef17d46
+1765276563: Client mqttx_9ef17d46 disconnected.
+1765276571: New client connected from ::ffff:172.20.0.1:34772 as mqttx_9ef17d46 (p5, c1, k60).
+1765276571: No will message specified.
+1765276571: Sending CONNACK to mqttx_9ef17d46 (0, 0)
+1765276571: Received SUBSCRIBE from mqttx_9ef17d46
+1765276571: 	BTS (QoS 0)
+1765276571: mqttx_9ef17d46 0 BTS
+1765276571: Sending SUBACK to mqttx_9ef17d46
